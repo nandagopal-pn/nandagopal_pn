@@ -15,7 +15,7 @@ export const RoleAnimator = () => {
 
   if (index === 0) {
     return (
-      <TextGenerateEffect words="Software Engineer." className="text-3xl sm:text-5xl md:text-7xl text-header" />
+      <TextGenerateEffect words="Python Full Stack Developer." className="text-3xl sm:text-5xl md:text-7xl text-header" />
     );
   } else {
     return (
@@ -26,9 +26,9 @@ export const RoleAnimator = () => {
 
 
 const RotateWords = ({
-  firstWord = ["Software", "Software", "Front-End", "Mobile"],
-  secondWord = ["Engineer.", "Developer.", "Developer.", "Developer."],
-  translateX = [0, 40, -120, 0]
+  firstWord = ["Python Full Stack", "Django", "React"],
+  secondWord = ["Developer.", "Developer.", "Developer."],
+  translateX = [0, 0, 0],
 }: {
   firstWord?: string[];
   secondWord?: string[];
