@@ -11,18 +11,23 @@ export const TechStackSlider = ({ className, style }: { className?: string; styl
   const speed = 0.45; // px per frame
 
   const initialTechstacks = [
-    { src: "/techstacks/kotlin.svg", alt: "kotlin" },
-    { src: "/techstacks/flutter.svg", alt: "flutter" },
+    // { src: "/techstacks/kotlin.svg", alt: "kotlin" },
+    // { src: "/techstacks/flutter.svg", alt: "flutter" },
     { src: "/techstacks/react.svg", alt: "react" },
     { src: "/techstacks/nextjs.svg", alt: "nextjs" },
     { src: "/techstacks/nodejs.svg", alt: "nodejs" },
-    { src: "/techstacks/dotnet.svg", alt: "dotnet" },
+    // { src: "/techstacks/dotnet.svg", alt: "dotnet" },
     { src: "/techstacks/typescript.svg", alt: "typescript" },
     { src: "/techstacks/python.svg", alt: "python" },
-    { src: "/techstacks/c++.svg", alt: "c++" },
+    // { src: "/techstacks/c++.svg", alt: "c++" },
     { src: "/techstacks/git.svg", alt: "git" },
-    { src: "/techstacks/firebase.svg", alt: "firebase" },
+    // { src: "/techstacks/firebase.svg", alt: "firebase" },
     { src: "/techstacks/postgresql.svg", alt: "postgresql" },
+    { src: "/techstacks/javascript.svg", alt: "javascript" },
+    { src: "/techstacks/github.svg", alt: "github" },
+    { src: "/techstacks/django.svg", alt: "django" },
+    { src: "/techstacks/mongodb.svg", alt: "mongodb" },
+    { src: "/techstacks/mysql.svg", alt: "mysql" },
     { src: "/techstacks/tailwindcss.svg", alt: "tailwindcss" },
   ];
 
