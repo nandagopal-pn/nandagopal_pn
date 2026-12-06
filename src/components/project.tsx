@@ -10,16 +10,28 @@ import { LuScrollText } from "react-icons/lu";
 import { BiExpandAlt } from "react-icons/bi";
 import { useTheme } from "./context/theme-context";
 
-export const Project = ({ title, description, imageUrl, link, number, breakpoint, techstacks, logo, project_story_path } : { title: string, description: string, imageUrl: string, link: string, number: number, breakpoint: Breakpoint, techstacks: TechStack[], logo: string, project_story_path?: string }) => {
+export const Project = ({ title, description, imageUrl, link, number, breakpoint, techstacks, logo, project_story_path }: { title: string, description: string, imageUrl: string, link?: string, number: number, breakpoint: Breakpoint, techstacks: TechStack[], logo: string, project_story_path?: string }) => {
+
   const techStackClassesDark: Record<TechStack, string> = {
-    "React": "border-cyan-400 text-cyan-400",
+    Python: "border-yellow-400 text-yellow-400",
+    Django: "border-green-400 text-green-400",
+    "Django REST Framework": "border-red-400 text-red-400",
+    React: "border-cyan-400 text-cyan-400",
+    JavaScript: "border-yellow-300 text-yellow-300",
+    HTML: "border-orange-400 text-orange-400",
+    CSS: "border-blue-400 text-blue-400",
+    PostgreSQL: "border-sky-400 text-sky-400",
+    MongoDB: "border-green-400 text-green-400",
+    MySQL: "border-orange-400 text-orange-400",
+    "Three.js": "border-purple-400 text-purple-400",
+    Vite: "border-violet-400 text-violet-400",
+    Git: "border-orange-400 text-orange-400",
+    GitHub: "border-gray-300 text-gray-300",
     "Next.js": "border-indigo-300 text-indigo-300",
     "TypeScript": "border-blue-400 text-blue-400",
     "Node.js": "border-emerald-400 text-emerald-400",
     "Express": "border-gray-400 text-gray-400",
-    "MongoDB": "border-green-400 text-green-400",
     "AWS": "border-yellow-400 text-yellow-400",
-    "PostgreSQL": "border-pink-400 text-pink-400",
     "Figma": "border-purple-400 text-purple-400",
     "Socket.io": "border-orange-400 text-orange-400",
     "Firebase": "border-yellow-300 text-yellow-300",
@@ -30,14 +42,25 @@ export const Project = ({ title, description, imageUrl, link, number, breakpoint
   };
 
   const techStackClassesLight: Record<TechStack, string> = {
-    "React": "border-cyan-600 text-cyan-600",
+    Python: "border-yellow-600 text-yellow-700",
+    Django: "border-green-600 text-green-700",
+    "Django REST Framework": "border-red-600 text-red-700",
+    React: "border-cyan-600 text-cyan-700",
+    JavaScript: "border-yellow-600 text-yellow-700",
+    HTML: "border-orange-600 text-orange-700",
+    CSS: "border-blue-600 text-blue-700",
+    PostgreSQL: "border-sky-600 text-sky-700",
+    MongoDB: "border-green-600 text-green-700",
+    MySQL: "border-orange-600 text-orange-700",
+    "Three.js": "border-purple-600 text-purple-700",
+    Vite: "border-violet-600 text-violet-700",
+    Git: "border-orange-600 text-orange-700",
+    GitHub: "border-gray-700 text-gray-800",
     "Next.js": "border-violet-600 text-violet-600",
     "TypeScript": "border-blue-500 text-blue-500",
     "Node.js": "border-emerald-600 text-emerald-600",
     "Express": "border-gray-600 text-gray-600",
-    "MongoDB": "border-green-600 text-green-600",
     "AWS": "border-yellow-600 text-yellow-600",
-    "PostgreSQL": "border-pink-600 text-pink-600",
     "Figma": "border-purple-600 text-purple-600",
     "Socket.io": "border-orange-600 text-orange-600",
     "Firebase": "border-yellow-700 text-yellow-700",
@@ -46,6 +69,7 @@ export const Project = ({ title, description, imageUrl, link, number, breakpoint
     "GCP": "border-green-700 text-green-700",
     "Vertex AI": "border-sky-600 text-sky-600",
   };
+
 
   const navigator = useRouter();
   const { isDarkMode } = useTheme();
@@ -61,10 +85,10 @@ export const Project = ({ title, description, imageUrl, link, number, breakpoint
   const displayHeight = getAspectHeight(imageUrl, displayWidth);
 
   return (
-    <motion.div 
+    <motion.div
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1, x: 0 }}
-      viewport={{once: false, amount: 0.3}}
+      viewport={{ once: false, amount: 0.3 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
       className="h-screen landscape:px-30 portrait:my-15 [@media(max-width:400px)]:portrait:pl-10 [@media(max-width:400px)]:portrait:pr-5" id={`project${number}`}
     >
@@ -90,12 +114,14 @@ export const Project = ({ title, description, imageUrl, link, number, breakpoint
             ))}
           </div>
           <div className="flex portrait:flex-col">
-            <CustomButton onClick={() => handleOpenUrl(link)} className="portrait:w-full">
-              <div className="flex items-center justify-center gap-2 font-semibold">
-                <BiExpandAlt className="text-xl" />
-                <span>View Project</span>
-              </div>
-            </CustomButton>
+            {link && (
+              <CustomButton onClick={() => handleOpenUrl(link)} className="portrait:w-full">
+                <div className="flex items-center justify-center gap-2 font-semibold">
+                  <BiExpandAlt className="text-xl" />
+                  <span>View Project</span>
+                </div>
+              </CustomButton>
+            )}
             {
               project_story_path && (
                 <CustomButton onClick={() => navigator.push(project_story_path)} className="portrait:w-full landscape:ml-10 portrait:mt-5" backgroundColor="bg-third" fillColor="bg-third-hover">
@@ -109,13 +135,13 @@ export const Project = ({ title, description, imageUrl, link, number, breakpoint
           </div>
         </div>
         <div className="flex items-center justify-center select-none">
-          <Image 
-            src={imageUrl} 
-            alt={title} 
-            width={displayWidth} 
+          <Image
+            src={imageUrl}
+            alt={title}
+            width={displayWidth}
             height={displayHeight}
             style={{ height: "auto" }}
-            draggable={false} 
+            draggable={false}
           />
         </div>
       </div>
