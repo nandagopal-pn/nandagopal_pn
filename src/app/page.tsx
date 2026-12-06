@@ -1,4 +1,5 @@
 'use client';
+import type { TechStack } from "@/components/interface/types";
 import React, { useEffect } from "react";
 import { Spotlight } from "@/components/ui/spotlight";
 import { SideBar } from "@/components/sidebar";
@@ -15,6 +16,70 @@ import { ThemeChanger } from "@/components/ui/theme-changer";
 import { useTheme } from "@/components/context/theme-context";
 import { GridBackground } from "@/components/ui/grid-background";
 import { AuroraBackground } from "@/components/ui/aurora-bg";
+
+
+type PortfolioProject = {
+  title: string;
+  description: string;
+  imageUrl: string;
+  logo: string;
+  number: number;
+  techstacks: TechStack[];
+  project_story_path: string;
+};
+
+const projects: PortfolioProject[] = [
+  {
+    title: "ResQDock",
+    description:
+      "A disaster relief coordination platform connecting shelters, NGOs, donors, and volunteers. Includes shelter capacity management, campaigns, donation workflows, and inventory tracking.",
+    imageUrl: "/project-placeholder.svg",
+    logo: "/project-placeholder.svg",
+    number: 1,
+    techstacks: [
+      "Python",
+      "Django",
+      "Django REST Framework",
+      "HTML",
+      "CSS",
+      "MySQL",
+    ],
+    project_story_path: "/projects/chroma-war",
+  },
+  {
+    title: "Streakline",
+    description:
+      "A habit tracking application that helps users manage daily habits and track their completion progress through an interactive interface.",
+    imageUrl: "/project-placeholder.svg",
+    logo: "/project-placeholder.svg",
+    number: 2,
+    techstacks: [
+      "React",
+      "JavaScript",
+      "Django",
+      "Django REST Framework",
+      "PostgreSQL",
+    ],
+    project_story_path: "/projects/next-sudoku",
+  },
+  {
+    title: "Nest Home Builders",
+    description:
+      "A website developed for a construction client, featuring project showcases, company information, media sections, and enquiry functionality.",
+    imageUrl: "/project-placeholder.svg",
+    logo: "/project-placeholder.svg",
+    number: 3,
+    techstacks: [
+      "React",
+      "JavaScript",
+      "Django REST Framework",
+      "PostgreSQL",
+      "Three.js",
+      "Vite",
+    ],
+    project_story_path: "/projects/seatudy",
+  },
+];
 
 function Home() {
   const [scrollIconOpacity, setScrollIconOpacity] = React.useState(0);
@@ -62,53 +127,13 @@ function Home() {
       )}
       <HomeSection />
 
-      <Project
-        title={'Chroma War'}
-        description={"A fast-paced two-player chain reaction strategy game. Challenge friends online or test your skills against a smart AI opponent!"}
-        imageUrl={"/chroma-war.webp"}
-        logo={"/chroma_war_logo.webp"}
-        link={"https://chroma-war.vercel.app"}
-        number={1}
-        breakpoint={breakpoint}
-        techstacks={['Next.js', 'TypeScript', 'Node.js', 'Socket.io']}
-        project_story_path={"/projects/chroma-war"}
-      />
-
-      <Project
-        title={'NExT Sudoku'}
-        description={"A modern take on the classic Sudoku puzzle, featuring a puzzle generation algorithm that creates unique puzzles for endless gameplay."}
-        imageUrl={"/next-sudoku.webp"}
-        logo={"/next_sudoku_logo.webp"}
-        link={"https://next-sudoku-web.vercel.app"}
-        number={2}
-        breakpoint={breakpoint}
-        techstacks={['Next.js', 'TypeScript', 'Node.js', 'AWS']}
-        project_story_path={"/projects/next-sudoku"}
-      />
-
-      <Project
-        title={'SEATUDY'}
-        description={"An online learning platform that is designed to enhance the learning experience through materials and resources tailored to individual student needs."}
-        imageUrl={"/seatudy.webp"}
-        logo={"/seatudy_logo.webp"}
-        link={"https://github.com/Filbert88/seatudy"}
-        number={3}
-        breakpoint={breakpoint}
-        techstacks={['Next.js', 'TypeScript', 'PostgreSQL', 'Express', 'Figma']}
-        project_story_path={"/projects/seatudy"}
-      />
-
-      <Project
-        title={'HORUS AI'}
-        description={"An intelligent real-time system that detects illegal parking behavior from live traffic camera feeds by analyzing driver actions and intent, rather than just identifying parked vehicles."}
-        imageUrl={"/horus-ai-preview.webp"}
-        logo={"/horus_logo.webp"}
-        link={"https://horusintelligence.vercel.app/"}
-        number={4}
-        breakpoint={breakpoint}
-        techstacks={['Next.js', 'GCP', 'YOLO', 'Flask', 'Firebase', 'Vertex AI']}
-        project_story_path={"/projects/horus-ai"}
-      />
+      {projects.map((project) => (
+        <Project
+          key={project.number}
+          {...project}
+          breakpoint={breakpoint}
+        />
+      ))}
 
       <Experience />
       <ContactSection />
