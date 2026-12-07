@@ -1,108 +1,214 @@
+
 "use client";
+
 import { SideBar } from "@/components/sidebar";
-import { Spotlight } from "@/components/ui/spotlight"
 import { TextRandomizerEffect } from "@/components/ui/text-randomizer";
 import { handleScrollTo } from "@/lib/utilfunctions";
-import Image from "next/image";
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { FaAngleDoubleUp, FaAngleRight } from "react-icons/fa";
 import { FaRegClock } from "react-icons/fa6";
 import { motion } from "framer-motion";
 import { useTailwindBreakpoint } from "@/components/hooks/breakpoint";
 import { ThemeChanger } from "@/components/ui/theme-changer";
-import { useTheme } from "@/components/context/theme-context";
 import { AuroraBackground } from "@/components/ui/aurora-bg";
 import { GridBackground } from "@/components/ui/grid-background";
 
-export default function Seatudy() {
+export default function NestHomeBuilders() {
   const navigator = useRouter();
   const { orientation } = useTailwindBreakpoint();
-  const { isDarkMode } = useTheme();
+
   return (
     <div className="flex flex-col items-center w-full h-fit font-light overflow-x-hidden">
       <AuroraBackground />
       <GridBackground />
       <SideBar />
       <ThemeChanger />
-      <motion.div 
+
+      <motion.div
         className="w-full max-w-[850px] p-5 py-25"
         initial={{ opacity: 0, y: 50 }}
-        animate={{ opacity: 1, y: 0 }}  
+        animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
       >
-        {
-          orientation === "landscape" ? <TextRandomizerEffect className="text-4xl text-header font-semibold" words="The Story Behind SEATUDY" delay={40} /> : <h1 className="text-4xl font-semibold">The Story Behind SEATUDY</h1>
-        }
+        {orientation === "landscape" ? (
+          <TextRandomizerEffect
+            className="text-4xl text-header font-semibold"
+            words="Building the Nest Home Builders Website"
+            delay={40}
+          />
+        ) : (
+          <h1 className="text-4xl font-semibold">
+            Building the Nest Home Builders Website
+          </h1>
+        )}
+
         <div className="flex mt-5 mb-3 text-cfgray text-sm items-center">
           <FaRegClock />
           <span className="ml-2">5 min read</span>
-          <span className="ml-auto">18 June 2024</span>
+          <span className="ml-auto">Project Overview</span>
         </div>
+
         <hr className="py-2 text-secondary" />
+
         <section className="flex flex-col gap-5 text-lg text-cfgray">
-          <p>It was a quiet morning during my 2nd semester break. While scrolling through Instagram, I stumbled upon a post promoting the <strong>Software Engineering Academy by COMPFEST</strong>. It is the largest annual technology event in Indonesia, organized by University of Indonesia (UI).</p>
-          <p>I was immediately interested. The Academy promised <strong>two months of intensive learning about software engineering best practices</strong>. But first, there was a recruitment challenge: build a full-stack online appointment platform for a fictional salon called <Link href="https://kensunjaya.github.io/SEA-Salon/" target="_blank" className={`${isDarkMode ? "text-blue-300" : "text-blue-500"} underline`}>SEA Salon</Link>.</p>
-          <p>The requirements were clear:</p>
+          <p>
+            A business website needs to do more than display information. It
+            should help visitors understand the business, explore its work, and
+            get in touch without unnecessary friction. That was the goal behind
+            the website I developed for <strong>Nest Home Builders</strong>.
+          </p>
+
+          <p>
+            This is an ongoing freelance project where I work on both the
+            frontend and backend, connecting the website interface to a
+            content-management backend.
+          </p>
+        </section>
+
+        <h2 className="pt-8 pb-5 text-3xl font-semibold">
+          Planning the Website
+        </h2>
+
+        <section className="flex flex-col gap-5 text-lg text-cfgray">
+          <p>
+            The website is designed to present the company&apos;s work and make
+            important information accessible to potential customers.
+            The main areas include:
+          </p>
+
           <ul className="list-disc space-y-2 ml-6">
-            <li className="pl-2">A working frontend and backend.</li>
-            <li className="pl-2">Two account modes: admin and customer.</li>
-            <li className="pl-2">Fully functional appointment booking features.</li>
+            <li className="pl-2">
+              Company information and project showcases.
+            </li>
+            <li className="pl-2">
+              Gallery and video content to present completed work.
+            </li>
+            <li className="pl-2">
+              Customer reviews and contact enquiry functionality.
+            </li>
+            <li className="pl-2">
+              Location information through an integrated map section.
+            </li>
           </ul>
-          <p>I committed myself fully to the task. For three days straight, I coded and refined the platform. Using <strong>React + Vite</strong> for the frontend and <strong>Firebase</strong> for the backend, I built a fully working solution. When I finally submitted it, I felt both nervous and proud.</p>
-          <p>Two weeks later, I received the email that changed everything: I passed the technical test and the interview, securing one of just <strong>20 seats</strong> in the Software Engineering Academy, selected from thousands of applicants.</p>
-          <div className="flex flex-col h-fit items-center">
-            <Image src="/sea-email.webp" alt="Email of Acceptance" width={600} height={218} style={{ height: "auto" }} />
-            <p className="text-center text-sm mt-3">The Email of Acceptance (translated from Bahasa Indonesia to English)</p>
-          </div>
+
+          <p>
+            One important requirement was to make website content manageable
+            through the backend instead of depending entirely on hardcoded
+            frontend data.
+          </p>
         </section>
-        <h2 className="pt-8 pb-5 text-3xl font-semibold">Entering the Academy</h2>
+
+        <h2 className="pt-8 pb-5 text-3xl font-semibold">
+          Frontend Development
+        </h2>
+
         <section className="flex flex-col gap-5 text-lg text-cfgray">
-          <p>The bootcamp kicked off with advanced topics: <strong>Microservices, Clean Code, Clean Architecture, APIs, Design Patterns, CI/CD, and Software Security</strong>. But beyond lectures, we were also assigned a hands-on project.</p>
-          <p>In teams of four, each with a mentor, we were tasked with building an online learning platform called <Link href="https://seatudy-real.vercel.app/popular-courses" target="_blank" className={`${isDarkMode ? "text-blue-300" : "text-blue-500"} underline`}>SEATUDY</Link>. The challenge was not just to code but to:</p>
+          <p>
+            I developed the frontend using <strong>React</strong>,
+            <strong> TanStack</strong>, and <strong>Vite</strong>. The interface
+            focuses on presenting the company&apos;s projects and media while
+            keeping navigation and contact options accessible.
+          </p>
+
+          <p>
+            One of the main interactive elements is a 3D house experience
+            built with <strong>Three.js</strong>. Instead of presenting the
+            house as a regular slideshow, the page uses scroll-based
+            progression through different parts of the 3D scene.
+          </p>
+
+          <p>
+            The 3D experience uses a GLB model and carefully configured
+            scroll positions to guide visitors through the visual presentation.
+          </p>
+        </section>
+
+        <h2 className="pt-8 pb-5 text-3xl font-semibold">
+          Backend and Data Integration
+        </h2>
+
+        <section className="flex flex-col gap-5 text-lg text-cfgray">
+          <p>
+            For the backend, I used <strong>Python</strong> and
+            <strong> Django REST Framework</strong> to expose APIs consumed by
+            the frontend.
+          </p>
+
+          <p>
+            The application uses <strong>PostgreSQL</strong> for structured
+            data. The backend includes models and API functionality for:
+          </p>
+
           <ul className="list-disc space-y-2 ml-6">
-            <li className="pl-2">Plan the architecture.</li>
-            <li className="pl-2">Apply clean code and design patterns.</li>
-            <li className="pl-2">Implement CI/CD pipelines.</li>
-            <li className="pl-2">Ensure security and scalability.</li>
+            <li className="pl-2">Company profile information.</li>
+            <li className="pl-2">Projects and project images.</li>
+            <li className="pl-2">Gallery images and video content.</li>
+            <li className="pl-2">Customer reviews.</li>
+            <li className="pl-2">Contact enquiries.</li>
           </ul>
-          <p>After dividing responsibilities, I was assigned as the Frontend Developer with additional minor backend tasks. We decided to build the frontend with <strong>Next.js</strong> and use <strong>PostgreSQL</strong> for structured user and course data. For media files (like course materials), we chose <strong>Cloudinary</strong> (free but limited). The database was hosted on <strong>Aiven</strong>.</p>
-          <p>We followed the <strong>Agile framework</strong>, holding <strong>daily standups</strong> and <strong>evening engineering syncs</strong> at 8 PM. Communication was key. We constantly shared progress, blockers, and solutions.</p>
+
+          <p>
+            I also worked on integrating the enquiry form with the backend
+            and configuring email notifications using Resend.
+          </p>
         </section>
-        <h2 className="pt-8 pb-5 text-3xl font-semibold">Developing SEATUDY</h2>
+
+        <h2 className="pt-8 pb-5 text-3xl font-semibold">
+          Challenges and Implementation
+        </h2>
+
         <section className="flex flex-col gap-5 text-lg text-cfgray">
-          <p>Development was challenging. APIs often didn’t behave as expected, database queries broke, and integrations sometimes failed. But every problem became an opportunity for collaboration. Each day, we tackled issues together, supporting one another to keep moving forward.</p>
-          <p>Two days before the deadline, we began <strong>User Acceptance Testing (UAT)</strong>. That’s when disaster struck:</p>
-          <ul className="list-disc space-y-2 ml-6">
-            <li className="pl-2">Bugs surfaced.</li>
-            <li className="pl-2">Server errors popped up.</li>
-            <li className="pl-2">Files uploaded to Cloudinary became inaccessible from the site.</li>
-          </ul>
-          <p>We barely slept for those last two days, debugging and fixing issues nonstop. By the morning of the deadline, we were exhausted, but SEATUDY was ready.</p>
-          <p>On presentation day, everything came together. We deployed the frontend on Vercel, the backend and database on Aiven, and <Link href="https://drive.google.com/file/d/1lzcoztaus4hk5dPZLngFIRMratDwJKrR/view?usp=sharing" target="_blank" className={`${isDarkMode ? "text-blue-300" : "text-blue-500"} underline`}>showcased</Link> the platform to the jury. The response was overwhelmingly positive. They were especially impressed by our UI/UX design and how well we executed under pressure.</p>
-          <div className="flex flex-col h-fit items-center">
-            <Image src="/online-pitching.webp" alt="Online Pitching of SEATUDY" width={800} height={385} style={{ height: "auto" }} />
-            <p className="text-center text-sm mt-3">The Presentation of SEATUDY Held Online</p>
-          </div>
+          <p>
+            One of the more challenging parts was bringing together a
+            scroll-controlled 3D experience and a content-driven website
+            without making the overall experience feel disconnected.
+          </p>
+
+          <p>
+            I also worked on connecting frontend sections to backend-managed
+            content, handling media, and keeping the contact functionality
+            integrated with the API.
+          </p>
+
+          <p>
+            This project gave me practical experience working across the
+            frontend, backend, database, API integration, and interactive
+            3D elements of a real client website.
+          </p>
         </section>
-        <h2 className="pt-8 pb-5 text-3xl font-semibold">Beyond SEATUDY</h2>
+
+        <h2 className="pt-8 pb-5 text-3xl font-semibold">
+          Current Status and What&apos;s Next?
+        </h2>
+
         <section className="flex flex-col gap-5 text-lg text-cfgray">
-          <p>While SEATUDY was the highlight, the Academy journey wasn’t over yet. For the final stage, participants from different divisions: User Experience, Product Management, Data Science, and Software Engineering were grouped into cross-functional teams of ten.</p>
-          <p>Our challenge: design a solution to help people with disabilities find meaningful employment. Unemployment rates for people with disabilities in Indonesia remain disproportionately high, and we were determined to build something impactful.</p>
-          <p>After several brainstorming sessions, we came up with <Link href="https://drive.google.com/file/d/1EPV72UQob9s_dqTMMIG-OYO_tFSSRwqK/view?usp=sharing" target="_blank" className={`${isDarkMode ? "text-blue-300" : "text-blue-500"} underline`}>ABILILINK</Link>, a platform that connects people with disabilities to job opportunities. Beyond job listings, the platform would also provide access to essential courses to help users upskill. I contributed by creating the use case diagrams and system design for the application.</p>
-          <p>At the COMPFEST 16 Graduation Night, held at University of Indonesia’s Faculty of Computer Science, we presented ABILILINK to the jury. To our delight, the project received strong appreciation, and when it was time to announce the winner, our team was named Best Case Study Team. Walking up to the stage with my teammates to receive our certificates and take photos was a moment I’ll never forget.</p>
-          <div className="flex flex-col h-fit items-center">
-            <Image src="/compfest-graduation-night.webp" alt="Graduation Night" width={800} height={369} style={{ height: "auto" }} />
-            <p className="text-center text-sm mt-3">The Pitching of ABILILINK at University of Indonesia</p>
-          </div>
-          <p>The SEATUDY journey was more than just building an online learning platform. It was about teamwork, problem-solving, and growth. From sleepless nights debugging to standing proudly on stage at COMPFEST, the experience taught me how to collaborate effectively, think architecturally, and deliver under pressure. It was one of the most transformative experiences of my academic life—and SEATUDY will always be a reminder of the power of teamwork and perseverance.</p>
+          <p>
+            Nest Home Builders is an ongoing project. The core website
+            structure and several integrations have been implemented, while
+            further work remains before the website is ready for its final
+            production launch.
+          </p>
+
+          <p>
+            The next steps include completing the remaining content
+            integrations, reviewing the full user experience, and preparing
+            the website for deployment.
+          </p>
         </section>
+
         <div className="flex mt-5 lg:mt-10 text-cfgray">
-          <button onClick={() => handleScrollTo("")} className="flex items-center hover:-translate-y-1 transition duration-300 cursor-pointer animate-pulse hover:text-secondary">
+          <button
+            onClick={() => handleScrollTo("")}
+            className="flex items-center hover:-translate-y-1 transition duration-300 cursor-pointer animate-pulse hover:text-secondary"
+          >
             <FaAngleDoubleUp />
             <span className="ml-2">Back to Top</span>
           </button>
-          <button onClick={() => navigator.push("/projects/horus-ai")} className="flex items-center hover:-translate-y-1 transition duration-300 cursor-pointer ml-auto hover:text-secondary">
+
+          <button
+            onClick={() => navigator.push("/projects/horus-ai")}
+            className="flex items-center hover:-translate-y-1 transition duration-300 cursor-pointer ml-auto hover:text-secondary"
+          >
             <FaAngleRight />
             <span className="ml-2">Next Article</span>
           </button>
