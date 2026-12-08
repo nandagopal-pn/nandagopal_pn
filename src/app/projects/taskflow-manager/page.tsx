@@ -226,7 +226,7 @@ export default function TaskFlowManager() {
           </button>
 
           <button
-            onClick={() => navigator.push("/projects/chroma-war")}
+            onClick={() => navigator.push("/projects/resqdock")}
             className="flex items-center hover:-translate-y-1 transition duration-300 cursor-pointer ml-auto hover:text-secondary"
           >
             <FaAngleRight />

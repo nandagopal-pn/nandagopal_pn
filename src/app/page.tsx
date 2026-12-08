@@ -44,7 +44,7 @@ const projects: PortfolioProject[] = [
       "CSS",
       "MySQL",
     ],
-    project_story_path: "/projects/chroma-war",
+    project_story_path: "/projects/resqdock",
   },
   {
     title: "Streakline",
@@ -60,7 +60,7 @@ const projects: PortfolioProject[] = [
       "Django REST Framework",
       "PostgreSQL",
     ],
-    project_story_path: "/projects/next-sudoku",
+    project_story_path: "/projects/streakline",
   },
   {
     title: "Nest Home Builders",
@@ -77,7 +77,7 @@ const projects: PortfolioProject[] = [
       "Three.js",
       "Vite",
     ],
-    project_story_path: "/projects/seatudy",
+    project_story_path: "/projects/nest-home-builders",
   },
   {
     title: "TaskFlow Manager",

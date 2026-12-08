@@ -234,7 +234,7 @@ export default function ResQDock() {
           </button>
 
           <button
-            onClick={() => navigator.push("/projects/next-sudoku")}
+            onClick={() => navigator.push("/projects/streakline")}
             className="flex items-center hover:-translate-y-1 transition duration-300 cursor-pointer ml-auto hover:text-secondary"
           >
             <FaAngleRight />

@@ -214,7 +214,7 @@ export default function Streakline() {
           </button>
 
           <button
-            onClick={() => navigator.push("/projects/seatudy")}
+            onClick={() => navigator.push("/projects/nest-home-builders")}
             className="flex items-center hover:-translate-y-1 transition duration-300 cursor-pointer ml-auto hover:text-secondary"
           >
             <FaAngleRight />
