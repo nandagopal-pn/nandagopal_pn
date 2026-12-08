@@ -79,6 +79,23 @@ const projects: PortfolioProject[] = [
     ],
     project_story_path: "/projects/seatudy",
   },
+  {
+    title: "TaskFlow Manager",
+    description:
+      "An authenticated task management application featuring personal workspaces, scheduled tasks, task categories, and consistency tracking through a streak system.",
+    imageUrl: "/project-placeholder.svg",
+    logo: "/project-placeholder.svg",
+    number: 4,
+    techstacks: [
+      "React",
+      "Vite",
+      "Python",
+      "Django",
+      "Django REST Framework",
+      "MySQL",
+    ],
+    project_story_path: "/projects/horus-ai",
+  },
 ];
 
 function Home() {
