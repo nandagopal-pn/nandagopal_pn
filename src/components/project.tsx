@@ -79,7 +79,6 @@ export const Project = ({ title, description, imageUrl, link, number, breakpoint
     if (url.includes("chroma-war")) return Math.round(w * 3258 / 4276);
     if (url.includes("next-sudoku")) return Math.round(w * 3114 / 3222);
     if (url.includes("seatudy")) return Math.round(w * 3513 / 6033);
-    if (url.includes("horus-ai-preview")) return Math.round(w * 2162 / 3580);
     return w;
   };
   const displayHeight = getAspectHeight(imageUrl, displayWidth);
