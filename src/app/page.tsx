@@ -94,7 +94,7 @@ const projects: PortfolioProject[] = [
       "Django REST Framework",
       "MySQL",
     ],
-    project_story_path: "/projects/horus-ai",
+    project_story_path: "/projects/taskflow-manager",
   },
 ];
 

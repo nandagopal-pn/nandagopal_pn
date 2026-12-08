@@ -206,7 +206,7 @@ export default function NestHomeBuilders() {
           </button>
 
           <button
-            onClick={() => navigator.push("/projects/horus-ai")}
+            onClick={() => navigator.push("/projects/taskflow-manager")}
             className="flex items-center hover:-translate-y-1 transition duration-300 cursor-pointer ml-auto hover:text-secondary"
           >
             <FaAngleRight />
