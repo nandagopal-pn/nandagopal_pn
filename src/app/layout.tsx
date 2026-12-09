@@ -28,10 +28,13 @@ const anonymousPro = Anonymous_Pro({
   display: "swap",
 });
 
+
 export const metadata: Metadata = {
-  title: "Kenneth Sunjaya",
-  description: "Explore the portfolio of Kenneth Sunjaya, a Software Engineer specializing in web development, machine learning, and problem-solving.",
+  title: "Nandagopal PN | Python Full Stack Developer",
+  description:
+    "Explore the portfolio of Nandagopal PN, a Python Full Stack Developer working with Python, Django, React, REST APIs, and modern web technologies.",
 };
+
 
 export default function RootLayout({
   children,
