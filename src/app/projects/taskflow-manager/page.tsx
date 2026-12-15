@@ -12,6 +12,7 @@ import { useTailwindBreakpoint } from "@/components/hooks/breakpoint";
 import { ThemeChanger } from "@/components/ui/theme-changer";
 import { GridBackground } from "@/components/ui/grid-background";
 import { AuroraBackground } from "@/components/ui/aurora-bg";
+import { ProjectStoryImage } from "@/components/project-story-image";
 
 export default function TaskFlowManager() {
   const navigator = useRouter();
@@ -68,6 +69,12 @@ export default function TaskFlowManager() {
             development.
           </p>
         </section>
+
+        <ProjectStoryImage
+          src="/projectsimage/taskflowmain.png"
+          alt="TaskFlow Manager application dashboard"
+          caption="TaskFlow Manager dashboard"
+        />
 
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Building the Application
@@ -141,6 +148,12 @@ export default function TaskFlowManager() {
           </p>
         </section>
 
+        <ProjectStoryImage
+          src="/projectsimage/taskflow1.png"
+          alt="TaskFlow Manager task management interface"
+          caption="Task management interface"
+        />
+
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Turning Consistency into Progress
         </h2>
@@ -169,6 +182,12 @@ export default function TaskFlowManager() {
             as an on-time completion.
           </p>
         </section>
+
+        <ProjectStoryImage
+          src="/projectsimage/taskflow2.png"
+          alt="TaskFlow Manager progress tracking interface"
+          caption="TaskFlow Manager progress interface"
+        />
 
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Notifications & Current Limitations

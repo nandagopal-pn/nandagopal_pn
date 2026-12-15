@@ -33,7 +33,7 @@ const projects: PortfolioProject[] = [
     title: "ResQDock",
     description:
       "A disaster relief coordination platform connecting shelters, NGOs, donors, and volunteers. Includes shelter capacity management, campaigns, donation workflows, and inventory tracking.",
-    imageUrl: "/project-placeholder.svg",
+    imageUrl: "/projectsimage/resqdockmain.png",
     logo: "/project-placeholder.svg",
     number: 1,
     techstacks: [
@@ -50,7 +50,7 @@ const projects: PortfolioProject[] = [
     title: "Streakline",
     description:
       "A habit tracking application that helps users manage daily habits and track their completion progress through an interactive interface.",
-    imageUrl: "/project-placeholder.svg",
+    imageUrl: "/projectsimage/habittrackermain.png",
     logo: "/project-placeholder.svg",
     number: 2,
     techstacks: [
@@ -66,7 +66,7 @@ const projects: PortfolioProject[] = [
     title: "Nest Home Builders",
     description:
       "A website developed for a construction client, featuring project showcases, company information, media sections, and enquiry functionality.",
-    imageUrl: "/project-placeholder.svg",
+    imageUrl: "/projectsimage/nesthomesmain.png",
     logo: "/project-placeholder.svg",
     number: 3,
     techstacks: [
@@ -83,7 +83,7 @@ const projects: PortfolioProject[] = [
     title: "TaskFlow Manager",
     description:
       "An authenticated task management application featuring personal workspaces, scheduled tasks, task categories, and consistency tracking through a streak system.",
-    imageUrl: "/project-placeholder.svg",
+    imageUrl: "/projectsimage/taskflowmain.png",
     logo: "/project-placeholder.svg",
     number: 4,
     techstacks: [

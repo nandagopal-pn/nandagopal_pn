@@ -12,6 +12,7 @@ import { useTailwindBreakpoint } from "@/components/hooks/breakpoint";
 import { ThemeChanger } from "@/components/ui/theme-changer";
 import { AuroraBackground } from "@/components/ui/aurora-bg";
 import { GridBackground } from "@/components/ui/grid-background";
+import { ProjectStoryImage } from "@/components/project-story-image";
 
 export default function NestHomeBuilders() {
   const navigator = useRouter();
@@ -65,6 +66,12 @@ export default function NestHomeBuilders() {
           </p>
         </section>
 
+        <ProjectStoryImage
+          src="/projectsimage/nesthomesmain.png"
+          alt="Nest Home Builders website homepage"
+          caption="Nest Home Builders homepage"
+        />
+
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Planning the Website
         </h2>
@@ -98,6 +105,12 @@ export default function NestHomeBuilders() {
           </p>
         </section>
 
+        <ProjectStoryImage
+          src="/projectsimage/nesthomes1.png"
+          alt="Nest Home Builders project gallery"
+          caption="Showcasing construction projects"
+        />
+
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Frontend Development
         </h2>
@@ -122,6 +135,12 @@ export default function NestHomeBuilders() {
             scroll positions to guide visitors through the visual presentation.
           </p>
         </section>
+
+        <ProjectStoryImage
+          src="/projectsimage/nesthomes2.png"
+          alt="Nest Home Builders website gallery and chat interface"
+          caption="Gallery and website interaction"
+        />
 
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Backend and Data Integration
@@ -152,6 +171,12 @@ export default function NestHomeBuilders() {
             and configuring email notifications using Resend.
           </p>
         </section>
+
+        <ProjectStoryImage
+          src="/projectsimage/nesthomes3.png"
+          alt="Nest Home Builders contact and enquiry section"
+          caption="Contact and enquiry interface"
+        />
 
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Challenges and Implementation

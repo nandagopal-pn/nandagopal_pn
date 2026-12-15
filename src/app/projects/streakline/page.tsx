@@ -12,6 +12,7 @@ import { useTailwindBreakpoint } from "@/components/hooks/breakpoint";
 import { ThemeChanger } from "@/components/ui/theme-changer";
 import { GridBackground } from "@/components/ui/grid-background";
 import { AuroraBackground } from "@/components/ui/aurora-bg";
+import { ProjectStoryImage } from "@/components/project-story-image";
 
 export default function Streakline() {
   const navigator = useRouter();
@@ -89,6 +90,12 @@ export default function Streakline() {
           </p>
         </section>
 
+        <ProjectStoryImage
+          src="/projectsimage/habittrackermain.png"
+          alt="Streakline habit tracking dashboard"
+          caption="The Streakline dashboard"
+        />
+
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Building the Frontend
         </h2>
@@ -106,6 +113,12 @@ export default function Streakline() {
             API requests instead of relying only on temporary frontend state.
           </p>
         </section>
+
+        <ProjectStoryImage
+          src="/projectsimage/habittracker3.png"
+          alt="Streakline habit and calendar interface"
+          caption="Managing habits and daily activities"
+        />
 
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Connecting the Backend
@@ -129,6 +142,12 @@ export default function Streakline() {
             to work on the interface and API functionality independently.
           </p>
         </section>
+
+        <ProjectStoryImage
+          src="/projectsimage/habittracker4.png"
+          alt="Streakline account interface"
+          caption="Account interface"
+        />
 
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Tracking Daily Progress
@@ -164,6 +183,12 @@ export default function Streakline() {
             and retrieved.
           </p>
         </section>
+
+        <ProjectStoryImage
+          src="/projectsimage/habittracker2.png"
+          alt="Streakline progress and analytics interface"
+          caption="Visualising habit progress"
+        />
 
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           What I Learned

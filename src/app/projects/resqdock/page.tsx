@@ -12,6 +12,7 @@ import { useTailwindBreakpoint } from "@/components/hooks/breakpoint";
 import { ThemeChanger } from "@/components/ui/theme-changer";
 import { GridBackground } from "@/components/ui/grid-background";
 import { AuroraBackground } from "@/components/ui/aurora-bg";
+import { ProjectStoryImage } from "@/components/project-story-image";
 
 export default function ResQDock() {
   const navigator = useRouter();
@@ -70,6 +71,12 @@ export default function ResQDock() {
             available to provide it.&rdquo;
           </blockquote>
         </section>
+
+        <ProjectStoryImage
+          src="/projectsimage/resqdockmain.png"
+          alt="ResQDock disaster relief dashboard"
+          caption="The ResQDock dashboard"
+        />
 
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Bringing Relief Activities Together
@@ -162,6 +169,12 @@ export default function ResQDock() {
           </p>
         </section>
 
+        <ProjectStoryImage
+          src="/projectsimage/resqdock4.png"
+          alt="ResQDock donation payment confirmation"
+          caption="Monetary donation payment flow — Razorpay test mode"
+        />
+
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Campaigns and Inventory
         </h2>
@@ -178,6 +191,12 @@ export default function ResQDock() {
             associated with relief activities.
           </p>
         </section>
+
+        <ProjectStoryImage
+          src="/projectsimage/resqdock3.png"
+          alt="ResQDock campaigns interface"
+          caption="Campaign management interface"
+        />
 
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           Technical Implementation
@@ -198,6 +217,12 @@ export default function ResQDock() {
             interact with one another.
           </p>
         </section>
+
+        <ProjectStoryImage
+          src="/projectsimage/resqdock5.png"
+          alt="ResQDock notifications interface"
+          caption="Notifications interface"
+        />
 
         <h2 className="pt-8 pb-5 text-3xl font-semibold">
           What&apos;s Next?
