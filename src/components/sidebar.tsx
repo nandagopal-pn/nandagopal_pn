@@ -89,7 +89,7 @@ export const SideBar = () => {
       {/* Mobile Top Navbar (Portrait / Small Screens) */}
       <nav className="fixed top-4 left-4 right-4 z-[999] flex md:hidden items-center justify-between px-5 py-3 rounded-full border border-header/10 bg-primary/85 backdrop-blur-md shadow-lg text-cfgray">
         <Image
-          src={isDarkMode ? "/pn.svg" : "/logolight.svg"}
+          src={isDarkMode ? "/pnwhite.svg" : "/pnblack.svg"}
           alt="Logo"
           width={32}
           height={32}
