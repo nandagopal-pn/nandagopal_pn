@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://kennethsunjaya.com
+Host: https://nandagopalpn.vercel.app
 
 # Sitemaps
-Sitemap: https://kennethsunjaya.com/sitemap.xml
+Sitemap: https://nandagopalpn.vercel.app/sitemap.xml
