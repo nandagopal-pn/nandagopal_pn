@@ -30,9 +30,42 @@ const anonymousPro = Anonymous_Pro({
 
 
 export const metadata: Metadata = {
-  title: "Nandagopal PN | Python Full Stack Developer",
+  title: {
+    default: "Nandagopal PN | Python Full Stack Developer",
+    template: "%s | Nandagopal PN",
+  },
   description:
-    "Explore the portfolio of Nandagopal PN, a Python Full Stack Developer working with Python, Django, React, REST APIs, and modern web technologies.",
+    "Nandagopal PN is a Python Full Stack Developer building web applications with Python, Django, React, REST APIs, and modern web technologies.",
+  applicationName: "Nandagopal PN Portfolio",
+  keywords: [
+    "Nandagopal PN",
+    "Python Developer",
+    "Python Full Stack Developer",
+    "Django Developer",
+    "React Developer",
+    "Full Stack Developer",
+    "Web Developer Kerala",
+  ],
+  authors: [{ name: "Nandagopal PN" }],
+  creator: "Nandagopal PN",
+  openGraph: {
+    type: "website",
+    title: "Nandagopal PN | Python Full Stack Developer",
+    description:
+      "Explore projects and work by Nandagopal PN, building web applications with Python, Django, React, and modern technologies.",
+    siteName: "Nandagopal PN Portfolio",
+    locale: "en_IN",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Nandagopal PN | Python Full Stack Developer",
+    description:
+      "Explore projects and work by Nandagopal PN, building web applications with Python, Django, and React.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 
@@ -43,9 +76,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${poppins.variable} ${anonymousPro.variable} ${inter.variable} overflow-x-hidden`}>
-      <head>
-        <link rel="icon" href="/favicon.ico" type="image/x-icon" />
-      </head>
+      
       <body className="antialiased bg-secondary font-primary text-white overflow-x-hidden transition-colors duration-300">
         <ThemeProvider>
         <ToastContainer
