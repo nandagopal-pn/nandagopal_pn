@@ -1,6 +1,6 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: 'https://kennethsunjaya.com',
+  siteUrl: 'https://nandagopalpn.vercel.app',
   generateRobotsTxt: true,
   sitemapSize: 7000,
 };

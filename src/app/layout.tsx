@@ -29,7 +29,10 @@ const anonymousPro = Anonymous_Pro({
 });
 
 
+
 export const metadata: Metadata = {
+
+  metadataBase: new URL("https://nandagopalpn.vercel.app"),
   title: {
     default: "Nandagopal PN | Python Full Stack Developer",
     template: "%s | Nandagopal PN",
@@ -48,6 +51,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Nandagopal PN" }],
   creator: "Nandagopal PN",
+
   openGraph: {
     type: "website",
     title: "Nandagopal PN | Python Full Stack Developer",
@@ -55,18 +59,30 @@ export const metadata: Metadata = {
       "Explore projects and work by Nandagopal PN, building web applications with Python, Django, React, and modern technologies.",
     siteName: "Nandagopal PN Portfolio",
     locale: "en_IN",
+    images: [
+      {
+        url: "/PORTFOLIO.png",
+        width: 1200,
+        height: 630,
+        alt: "Nandagopal PN - Python Full Stack Developer",
+      },
+    ],
   },
+
   twitter: {
     card: "summary_large_image",
     title: "Nandagopal PN | Python Full Stack Developer",
     description:
       "Explore projects and work by Nandagopal PN, building web applications with Python, Django, and React.",
+    images: ["/PORTFOLIO.png"],
   },
+
   robots: {
     index: true,
     follow: true,
   },
 };
+
 
 
 export default function RootLayout({
