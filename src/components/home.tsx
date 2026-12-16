@@ -20,7 +20,7 @@ export const HomeSection = () => {
           <div className="w-full max-w-[50rem]">
             <RoleAnimator />
           </div>
-          <TextGenerateEffect font="font-inter" words={'"I build practical web applications using Python, Django, React, and modern web technologies with a focus on performance, scalability, and user experience."'} className="tracking-widest text-sm sm:text-base md:text-lg text-cfgray max-w-[50rem] mt-3" duration={0.2} delay={0.15} />
+          <TextGenerateEffect font="font-inter" words={'"I’m a Python Full Stack Developer building practical web applications with Django, React, and PostgreSQL. I enjoy working across backend APIs, databases, and frontend interfaces to turn ideas into useful products."'} className="tracking-widest text-sm sm:text-base md:text-lg text-cfgray max-w-[50rem] mt-3" duration={0.2} delay={0.15} />
           <TechStackSlider className="mt-10 w-full max-w-[50rem]" style={{ opacity: techStackOpacity / 100 }} />
         </div>
       </div>

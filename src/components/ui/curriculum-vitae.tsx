@@ -5,7 +5,7 @@ export const ViewCVButton = () => {
   return (
     <div className="fixed top-3 md:top-10 right-3 md:right-10 w-fit h-fit z-1000 hidden md:block">
       <CustomButton
-        onClick={() => window.open("https://drive.google.com/file/d/1FK6_qN6HIfVV9YIiNEB3ayr-irGcylff/view?usp=sharing", "_blank")}
+        onClick={() => window.open("https://drive.google.com/file/d/1yT9-NpCY1yTUbftBhm78iYhaV7yFxiY0/view?usp=sharing", "_blank")}
         nofill
         className="font-normal"
       >

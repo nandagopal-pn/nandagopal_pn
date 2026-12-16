@@ -23,7 +23,7 @@ export const SideBar = () => {
   const handleNavClick = (e: React.MouseEvent, id: string) => {
     if (id === "cv") {
       e.preventDefault();
-      window.open("https://drive.google.com/file/d/1FK6_qN6HIfVV9YIiNEB3ayr-irGcylff/view?usp=sharing", "_blank");
+      window.open("https://drive.google.com/file/d/1yT9-NpCY1yTUbftBhm78iYhaV7yFxiY0/view?usp=drive_link", "_blank");
       return;
     }
     if (pathname !== "/") {
@@ -57,7 +57,7 @@ export const SideBar = () => {
       <nav className="fixed top-5 text-cfgray md:top-10 left-0 md:left-5 lg:left-10 h-0 w-16 bg-transparent hidden md:flex md:flex-col items-center justify-between z-[999] md:scale-100">
         <div className="flex flex-col items-center space-y-45">
           <Image
-            src={isDarkMode ? "/logo.svg" : "/logolight.svg"}
+            src={isDarkMode ? "/pnwhite.svg" : "/pnblack.svg"}
             alt="Logo"
             width={48}
             height={48}
@@ -89,7 +89,7 @@ export const SideBar = () => {
       {/* Mobile Top Navbar (Portrait / Small Screens) */}
       <nav className="fixed top-4 left-4 right-4 z-[999] flex md:hidden items-center justify-between px-5 py-3 rounded-full border border-header/10 bg-primary/85 backdrop-blur-md shadow-lg text-cfgray">
         <Image
-          src={isDarkMode ? "/logo.svg" : "/logolight.svg"}
+          src={isDarkMode ? "/pnwhite.svg" : "/pnblack.svg"}
           alt="Logo"
           width={32}
           height={32}
@@ -105,7 +105,7 @@ export const SideBar = () => {
           ].map(({ label, id }) => (
             <a
               key={label}
-              href={id === "cv" ? "https://drive.google.com/file/d/1FK6_qN6HIfVV9YIiNEB3ayr-irGcylff/view?usp=sharing" : (pathname === "/" ? id : "/" + id)}
+              href={id === "cv" ? "https://drive.google.com/file/d/1yT9-NpCY1yTUbftBhm78iYhaV7yFxiY0/view?usp=sharing" : (pathname === "/" ? id : "/" + id)}
               target={id === "cv" ? "_blank" : undefined}
               onClick={(e) => handleNavClick(e, id)}
               className="text-[11px] sm:text-xs tracking-wider font-bold text-header hover:text-secondary active:text-secondary transition-colors duration-300"
