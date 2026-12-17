@@ -34,7 +34,7 @@ const projects: PortfolioProject[] = [
     description:
       "A disaster relief coordination platform connecting shelters, NGOs, donors, and volunteers. Includes shelter capacity management, campaigns, donation workflows, and inventory tracking.",
     imageUrl: "/projectsimage/resqdockmain.png",
-    logo: "/project-placeholder.svg",
+    logo: "/resqdocklogo.svg",
     number: 1,
     techstacks: [
       "Python",
@@ -51,7 +51,7 @@ const projects: PortfolioProject[] = [
     description:
       "A habit tracking application that helps users manage daily habits and track their completion progress through an interactive interface.",
     imageUrl: "/projectsimage/habittrackermain.png",
-    logo: "/project-placeholder.svg",
+    logo: "/sreaklinelogo.svg",
     number: 2,
     techstacks: [
       "React",
@@ -67,7 +67,7 @@ const projects: PortfolioProject[] = [
     description:
       "A website developed for a construction client, featuring project showcases, company information, media sections, and enquiry functionality.",
     imageUrl: "/projectsimage/nesthomesmain.png",
-    logo: "/project-placeholder.svg",
+    logo: "/nesthomeslogo.svg",
     number: 3,
     techstacks: [
       "React",
@@ -84,7 +84,7 @@ const projects: PortfolioProject[] = [
     description:
       "An authenticated task management application featuring personal workspaces, scheduled tasks, task categories, and consistency tracking through a streak system.",
     imageUrl: "/projectsimage/taskflowmain.png",
-    logo: "/project-placeholder.svg",
+    logo: "/taskflowlogo.svg",
     number: 4,
     techstacks: [
       "React",
